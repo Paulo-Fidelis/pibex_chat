@@ -1,0 +1,4 @@
+rasa
+cryptography==41.0.7
+absl-py
+jax

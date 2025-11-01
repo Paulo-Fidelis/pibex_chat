@@ -156,24 +156,25 @@ responses:
     - text: "O email da direção de ensino é: den@jaboatao.ifpe.edu.br, isso te ajudou?"
 
   utter_contatos:
-    - text: "DIREÇÃO DE ENSINO - den@jaboatao.ifpe.edu.br
-      DIVISÃO DE PESQUISA E EXTENSÃO - dpex@jaboatao.ifpe.edu.br
-      COORDENAÇÃO DO TECNÓLOGO EM ANÁLISE E DESENVOLVIMENTO DE SISTEMAS - coordenacao.ads@jaboatao.ifpe.edu.br
-      COORDENAÇÃO DO TÉCNICO EM INFORMÁTICA PARA INTERNET - cipi@jaboatao.ifpe.edu.br
-      COORDENAÇÃO DO TÉCNICO EM QUALIDADE - cctq@jaboatao.ifpe.edu.br
-      COORDENAÇÃO DO TÉCNICO EM ADMINISTRAÇÃO - 
-      COORDENAÇÃO DO TÉCNICO EM COMÉRCIO - 
-      CRADT (Secretaria) - atendimento.secretaria@jaboatao.ifpe.edu.br
-      BIBLIOTECA - biblioteca@jaboatao.ifpe.edu.br
-      COORDENADORIA DE RELAÇÕES EMPRESARIAIS, ESTÁGIOS E EGRESSOS - cree@jaboatao.ifpe.edu.br 
-      COORDENADORIA DE MONITORIA - monitoria@jaboatao.ifpe.edu.br 
-      DIVISÃO DE ASSISTÊNCIA AO ENSINO E AO ESTUDANTE - daee@jaboatao.ifpe.edu.br
-      Sobre Carteira Estudantil: carteiraestudante@jaboatao.ifpe.edu.br 
-      COORDENADORIA DE PSICOLOGIA - anamelia.mello@jaboatao.ifpe.edu.br
-      PEDAGOGAS- adriana.assis@jaboatao.ifpe.edu.br e graciele.gomes@jaboatao.ifpe.edu.br
-      ASSESSORIA DE COMUNICAÇÃO - ascom@jaboatao.ifpe.edu.br
-      Fonte: https://sites.google.com/jaboatao.ifpe.edu.br/ensino/nossos-contatos"
-
+    - text: |
+        DIREÇÃO DE ENSINO - den@jaboatao.ifpe.edu.br
+        DIVISÃO DE PESQUISA E EXTENSÃO - dpex@jaboatao.ifpe.edu.br
+        COORDENAÇÃO DO TECNÓLOGO EM ANÁLISE E DESENVOLVIMENTO DE SISTEMAS - coordenacao.ads@jaboatao.ifpe.edu.br
+        COORDENAÇÃO DO TÉCNICO EM INFORMÁTICA PARA INTERNET - cipi@jaboatao.ifpe.edu.br
+        COORDENAÇÃO DO TÉCNICO EM QUALIDADE - cctq@jaboatao.ifpe.edu.br
+        COORDENAÇÃO DO TÉCNICO EM ADMINISTRAÇÃO - 
+        COORDENAÇÃO DO TÉCNICO EM COMÉRCIO - 
+        CRADT (Secretaria) - atendimento.secretaria@jaboatao.ifpe.edu.br
+        BIBLIOTECA - biblioteca@jaboatao.ifpe.edu.br
+        COORDENADORIA DE RELAÇÕES EMPRESARIAIS, ESTÁGIOS E EGRESSOS - cree@jaboatao.ifpe.edu.br 
+        COORDENADORIA DE MONITORIA - monitoria@jaboatao.ifpe.edu.br 
+        DIVISÃO DE ASSISTÊNCIA AO ENSINO E AO ESTUDANTE - daee@jaboatao.ifpe.edu.br
+        Sobre Carteira Estudantil: carteiraestudante@jaboatao.ifpe.edu.br 
+        COORDENADORIA DE PSICOLOGIA - anamelia.mello@jaboatao.ifpe.edu.br
+        PEDAGOGAS - adriana.assis@jaboatao.ifpe.edu.br e graciele.gomes@jaboatao.ifpe.edu.br
+        ASSESSORIA DE COMUNICAÇÃO - ascom@jaboatao.ifpe.edu.br
+        Fonte: https://sites.google.com/jaboatao.ifpe.edu.br/ensino/nossos-contatos
+  
   utter_div_pesquisa:
     - text: "O e-mail da Divisão de Pesquisa e extensão é: dpex@jaboatao.ifpe.edu.br"
 
